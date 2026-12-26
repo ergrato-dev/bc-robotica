@@ -1,5 +1,11 @@
 # Proyecto — Semana 07
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué capa se añade esta semana
 
 Tu robot ya sabe dónde está (`odom → base_link`) y dónde lleva su sensor
